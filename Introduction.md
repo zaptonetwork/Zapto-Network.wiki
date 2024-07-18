@@ -4,7 +4,7 @@
 - This Server cannot public right now. It only uses private IP so only player who has sent IP by us can join this server.
 - IP (Not Public): vie.zapto.org
 ### More about Zapto Network
-- You can easily learn more about Zapto Network Server and their minigames by switching tab on the left.
+- You can easily learn more about Zapto Network Server and their minigames by switching tab on the right.
 
 
 
