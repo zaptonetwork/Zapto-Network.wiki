@@ -51,4 +51,4 @@
       - Day/Night Cycles: This is a new feature for all the maps. Daytime lasts 24 minutes while the night lasts 
         12 minutes. (same time on all the servers).
       - Mystic Well: [Click here](https://hypixel.fandom.com/wiki/The_Pit#Mystic_Well) for more info!
-      
+      - Attack Delay System (Inspired by Hypixel): Longer attack tick in 1.8 to prevent hacker.
