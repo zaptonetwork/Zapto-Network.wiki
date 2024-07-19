@@ -40,4 +40,15 @@
       - Reset: Go back to the first parkour point (not the checkpoint) and reset your timer.
       - Checkpoint: When you have reached the checkpoint, you'll be able to to go back to that checkpoint.
       - Cancel Parkour: Give up Parkour challenge and your stats won't be affected this sessions.
+  - About Zapto Shop (Update: V1.2.0):
+      - Buying rank, booster, Game Coins using Gold.
+**──────────────────────── The Pit (Inspired by Hypixel) ────────────────────────**
+  - # The Pit
+    - New Map: Castle 
+      - Castle is the 2th map in rotation (Only The Zapto Pit). It's a special map in many ways, featuring a larger, 
+      more open playable area, unique fresh layout, map-specific.
+      - Region: Port, Forest, Farm, The City.
+      - Day/Night Cycles: This is a new feature for all the maps. Daytime lasts 24 minutes while the night lasts 
+        12 minutes. (same time on all the servers).
+      - Mystic Well: [Click here](https://hypixel.fandom.com/wiki/The_Pit#Mystic_Well) for more info!
       
