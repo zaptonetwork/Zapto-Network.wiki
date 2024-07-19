@@ -26,14 +26,14 @@
         - Social Media Reward: Claim EXP, Game Coins if you are a Youtuber and introduce our server.
         - Visit Our GitHub: Visit our GitHub to get EXP.
         - Link your Email: Link your email to get rewards.
-      - Permanent Rewards:
+      - Daily Rewards:
         - Daily Rewards: Join our server every day to get rewards.
   - About The Collections (Update: V1.2.0):
     - Collections can be used in lobby or in-game (Cosmetics). It allows player can customize their
       Effects, Banner, Hat, and More! By opening any mystery boxes that you have. The better cosmetic rarity
       the more ultimately it becomes.
   - About Parkour Course:
-    - The Parkour Course is OUT in the main lobby and another minigames lobby. You can start your Parkour challenge
+    - The Parkour Course is OUT in the main lobby and another minigames lobby. You can start Parkour challenge
       every time. While you are doing parkour challenge, the timer will be started and you need to get to the end 
       as soon as possible You cannot run any commands, you can find some tools in your inventory:
       - Visible / Unvisible Other Player: You can hide everyone while you are doing parkour challenge.
@@ -42,6 +42,7 @@
       - Cancel Parkour: Give up Parkour challenge and your stats won't be affected this sessions.
   - About Zapto Shop (Update: V1.2.0):
       - Buying rank, booster, Game Coins using Gold.
+***
 **──────────────────────── The Pit (Inspired by Hypixel) ────────────────────────**
 - # **The Pit**
   - New Map: Castle 
@@ -69,7 +70,17 @@
         - 1,500 gold for being on the team with the most kills
         - 150 gold for being on the losing team
     - Ranking System: List 10 Players with the highest Level.
-
+***
+**──────────────────────── Skyblock (Inspired by Hypixel) ────────────────────────**
+- # **Skyblock**
+  - Zapto SkyBlock, or simply SkyBlock, is a persistent minigame. It can be accessed by 
+clicking on the NPC in the Main Lobby, by pressing on the head icon in the server selector menu. 
+SkyBlock has no win condition or specific goal; rather, players create their own goals: some attempt 
+to get the best armor and weapons, some work to maximize their skills, and some build impressive islands. 
+Players start on the Private Island, and are given quests that teach them how to play. When players
+go through the portal to the Hub, they have many options. They can start leveling skills, such as 
+Mining, Farming, and Combat. There are separate islands focused on specific skills, unlocked after a certain 
+amount of levels in that skill. Leveling these skills up increases various statistics, AND MORE!
 
 
 
