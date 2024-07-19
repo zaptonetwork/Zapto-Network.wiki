@@ -3,7 +3,7 @@
 ***
 
 **──────────────────────── Main Lobby (Inspired by Hypixel) ────────────────────────**
-- # The Main Lobby
+- # **The Main Lobby**
   - The central lobby for the server. 
     It has several NPCs to connect directly to a game/lobby 
     and a nether portal behind the player that opens the 
@@ -43,12 +43,39 @@
   - About Zapto Shop (Update: V1.2.0):
       - Buying rank, booster, Game Coins using Gold.
 **──────────────────────── The Pit (Inspired by Hypixel) ────────────────────────**
-  - # The Pit
-    - New Map: Castle 
-      - Castle is the 2th map in rotation (Only The Zapto Pit). It's a special map in many ways, featuring a larger, 
+- # **The Pit**
+  - New Map: Castle 
+    - Castle is the 2th map in rotation (Only The Zapto Pit). It's a special map in many ways, featuring a larger, 
       more open playable area, unique fresh layout, map-specific.
-      - Region: Port, Forest, Farm, The City.
-      - Day/Night Cycles: This is a new feature for all the maps. Daytime lasts 24 minutes while the night lasts 
-        12 minutes. (same time on all the servers).
-      - Mystic Well: [Click here](https://hypixel.fandom.com/wiki/The_Pit#Mystic_Well) for more info!
-      - Attack Delay System (Inspired by Hypixel): Longer attack tick in 1.8 to prevent hacker.
+    - Region: Port, Forest, Farm, The City.
+    - Day/Night Cycles: This is a new feature for all the maps. Daytime lasts 24 minutes while the night lasts 
+      12 minutes. (same time on all the servers).
+    - Mystic Well: [Click here](https://hypixel.fandom.com/wiki/The_Pit#Mystic_Well) for more info!
+    - Attack Delay System (Inspired by Hypixel): Longer attack tick in 1.8 to prevent hacker.
+    - New Event: Team Deathmatch
+      - Team Deathmatch, often abbreviated to TDM, is a major event in the Hypixel Pit. Like all major events, 
+        when it occurs, 3 minutes advance warning is given. Team Deathmatch lasts for 5 minutes.
+        When Team Deathmatch starts, all players are assigned to either the red team or the blue team. Players 
+        cannot attack players on the same team as they are on. Placement in the event is determined by how many 
+        kills and assists a player obtains during the event. Players can view what team they are on by viewing their name color or the color of the wool 
+        on their head.
+      - During Team Deathmatch, the following gameplay change takes effect:
+        - Gain double gold and XP from kills and assists.
+      - The following rewards can be also obtained during Team Deathmatch:
+          - 2 renown and 2,000 gold for placing in the top 3
+          - 1 renown and 1,500 gold for placing in the top 20
+          - 200 gold for placing 21st or below
+      - Additional rewards that players can earn during Team Deathmatch:
+        - 1,500 gold for being on the team with the most kills
+        - 150 gold for being on the losing team
+    - Ranking System: List 10 Players with the highest Level.
+
+
+
+
+
+
+
+
+
+
