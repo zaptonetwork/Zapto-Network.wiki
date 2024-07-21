@@ -90,7 +90,7 @@
         - Includes Area: ⏣ Coal Mine, ⏣ Farm, ⏣ Wilderness, ⏣ Village, ⏣ Forest.
       - **⏣ Gold Mine (V1.2.0):** The Gold Mine is an island that players progress to after the Coal Mine. The mine consists of Coal Ore, Iron Ore, Gold Ore and Cobblestone.
         - Includes Area: ⏣ Gold Mine.
-  - **Skills:** 
+  - **Skills:**
     - There are 9 Skills. Each one is primarily levelled up through a specific type of action, such as killing Mobs for Combat or breaking blocks for Mining. Leveling up your Skills grants Coins, SkyBlock XP, Stats, and passive abilities.
       - **Farming:** is one of the Skills available for players to level up as they perform certain actions that give them Farming XP.
         - Reward Per Level: | ❤ Health Bonus, Increases Farming Fortune, which increases your chance for multiple crops |
@@ -119,6 +119,9 @@ Unlocks new Sea Creatures (for specific levels) |
         - Gain XP Methods: Fishing up loot with any Fishing Rod
 Killing Sea Creatures that can be caught through fishing
 Collecting from Fishing Minions such as Fishing Minions and Clay Minions
+      - **Alchemy**: is one of the Skills available for players to level up as they perform certain actions that give them Alchemy XP.
+        - Reward Per Level: | ✎ Intelligence Bonus, Increases duration for brewed Potions |
+        - Gain XP Methods: **N/A**
 
 
 
