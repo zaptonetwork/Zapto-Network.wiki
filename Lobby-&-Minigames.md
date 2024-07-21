@@ -1,5 +1,4 @@
-**NOTICE: ALL OF THIS GUIDE HERE DOES NOT FULLY SIMILAR TO HYPIXEL. FOR MORE INFORMATION, **
-**GO TO THE HYPIXEL WIKI PAGE TO GET MORE INFORMATION OR CLICK [HERE](https://hypixel.fandom.com/wiki/Hypixel_Wiki). **
+**NOTICE: THIS IS THE ZAPTO NETWORK WIKI AND IT BASED ON HYPIXEL WIKI. FOR MORE INFORMATION, GET TO THE HYPIXEL WIKI PAGE OR CLICK** [**HERE**](https://hypixel.fandom.com/wiki/Hypixel_Wiki).
 
 ***
 
@@ -91,6 +90,12 @@
         - Includes Area: ⏣ Coal Mine, ⏣ Farm, ⏣ Wilderness, ⏣ Village, ⏣ Forest.
       - **⏣ Gold Mine (V1.2.0):** The Gold Mine is an island that players progress to after the Coal Mine. The mine consists of Coal Ore, Iron Ore, Gold Ore and Cobblestone.
         - Includes Area: ⏣ Gold Mine.
+  - **Skills:** 
+    - There are 12 Skills, 10 main and 2 cosmetic. Each one is primarily levelled up through a specific type of action, such as killing Mobs for Combat or breaking blocks for Mining. Leveling up your Skills grants Coins, SkyBlock XP, Stats, and passive abilities.
+      - **Farming:** is one of the Skills available for players to level up as they perform certain actions that give them Farming XP.
+        - Reward Per Level: | ❤ Health Bonus, Increases Farming Fortune, which increases your chance for multiple crops |
+        - Collecting naturally grown crops such as Wheat, Carrots, Potatoes, Pumpkins and Melons Collecting from Farming Minions such as Wheat Minions, Carrot Minions, Potato Minions, Pumpkin Minions,Nether Warts and Melon Minions
+Shearing Sheep.
 
 
 
