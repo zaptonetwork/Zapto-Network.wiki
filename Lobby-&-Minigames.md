@@ -91,21 +91,34 @@
       - **⏣ Gold Mine (V1.2.0):** The Gold Mine is an island that players progress to after the Coal Mine. The mine consists of Coal Ore, Iron Ore, Gold Ore and Cobblestone.
         - Includes Area: ⏣ Gold Mine.
   - **Skills:** 
-    - There are 12 Skills, 10 main and 2 cosmetic. Each one is primarily levelled up through a specific type of action, such as killing Mobs for Combat or breaking blocks for Mining. Leveling up your Skills grants Coins, SkyBlock XP, Stats, and passive abilities.
+    - There are 9 Skills. Each one is primarily levelled up through a specific type of action, such as killing Mobs for Combat or breaking blocks for Mining. Leveling up your Skills grants Coins, SkyBlock XP, Stats, and passive abilities.
       - **Farming:** is one of the Skills available for players to level up as they perform certain actions that give them Farming XP.
         - Reward Per Level: | ❤ Health Bonus, Increases Farming Fortune, which increases your chance for multiple crops |
         - Gain XP Methods: Collecting naturally grown crops such as Wheat, Carrots, Potatoes, Pumpkins and Melons Collecting from Farming Minions such as Wheat Minions, Carrot Minions, Potato Minions, Pumpkin Minions,Nether Warts and Melon Minions ; Shearing Sheep.
-      - **Mining:** Mining is one of the ten non-cosmetic Skills available for players to level up as they perform certain actions that grant Mining experience.
+      - **Mining:** Mining is one of the 9 non-cosmetic Skills available for players to level up as they perform certain actions that grant Mining experience.
         - Reward Per Level: | ❈ Defense Bonus, Increases Mining Fortune, which increases your chance for multiple ore drops Unlocks Reforging with Reforge Stones (for specific levels) |
         - Gain XP Methods: Mining naturally generated Ores and Stones such as Cobblestone, Iron Ore, Gold Ore, Coal Ore , Lapis Lazuli Ore, Diamond Ore and so on. Collecting from Snow Minions Collecting from Mining Minions such as Cobblestone Minions, Iron Minions, Gold Minions, Coal Minions and Lapis Minions
 ; Commissions.
-      - **Combat:** is one of the 12 Skills available for players to level up as they perform certain actions that give them Combat XP.
+      - **Combat:** is one of the 9 Skills available for players to level up as they perform certain actions that give them Combat XP.
         - Reward Per Level: | ☣ Crit Chance Bonus,
- Increases damage dealt to mobs|
+ Increases damage dealt to mobs |
         - Gain XP Methods: Defeating Mobs such as Zombies, Skeletons, Spiders, Endermen, Ghasts, and Slayer Bosses
 Collecting from Combat Minions such as Zombie Minion, Skeleton Minion, Spider Minion, Enderman Minion, Ghast Minion and Slayer Minions
 Increasing your Bestiary milestone
 A great early game way of getting combat levels is to go to the Arachne's burrow in the Spider's den and slay some spiders
+      - **Foraging:** is one of the Skills available for players to level up as they perform certain actions that give them Foraging XP.
+        - Reward Per Level: | ❁ Strength Bonus, 
+Increases Foraging Fortune, which increases your chance for multiple logs |
+        - Gain XP Methods: Chopping down naturally growing trees and collecting logs such as Oak Wood, Birch Wood, Jungle Wood and Dark Oak Wood
+Picking naturally grown Flowers such as Dandelions and Poppies
+Collecting from Foraging Minions such as Oak Minions, Birch Minions, Jungle Minions, Dark Oak Minions and Flower Minions
+      - **Fishing:** is one of the Skills available for players to level up by performing certain actions that give them Fishing XP.
+        - Reward Per Level: | ❤ Health Bonus, 
+Increases chances of fishing up treasures, 
+Unlocks new Sea Creatures (for specific levels) |
+        - Gain XP Methods: Fishing up loot with any Fishing Rod
+Killing Sea Creatures that can be caught through fishing
+Collecting from Fishing Minions such as Fishing Minions and Clay Minions
 
 
 
