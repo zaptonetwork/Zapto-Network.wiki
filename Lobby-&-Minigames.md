@@ -1,4 +1,5 @@
-**Lobby**
+**NOTICE: ALL OF THIS GUIDE HERE DOES NOT FULLY SIMILAR TO HYPIXEL. FOR MORE INFORMATION, **
+**GO TO THE HYPIXEL WIKI PAGE TO GET MORE INFORMATION OR CLICK [HERE](https://hypixel.fandom.com/wiki/Hypixel_Wiki). **
 
 ***
 
@@ -8,7 +9,7 @@
     It has several NPCs to connect directly to a game/lobby 
     and a nether portal behind the player that opens the 
     Game Menu. In Zapto Network version 1.2.0, player can
-    find The Delivery Man and Parkour course.
+    find The Delivery Man and a Parkour course.
   - About The Delivery Man (Update: V1.2.0):
     - The Delivery Man is a NPC that was introduced to Hypixel 
     on May 1, 2015. As his name implies, he delivers rewards to player.
@@ -45,6 +46,11 @@
 ***
 **──────────────────────── The Pit (Inspired by Hypixel) ────────────────────────**
 - # **The Pit**
+  - The Pit spawns players in a persistent minigame complete with levels, items, and perks purchasable 
+  in the mini-lobby above the map before dropping from the lobby into the map. Players start out with a 
+  combination of Chainmail and Iron Armor (excluding a helmet), an Iron Sword, a Bow, and 32 arrows. 
+  Players can drop into the map or use a slime launcher to battle other players and obtain XP 
+  and Gold to progress in the game.
   - New Map: Castle 
     - Castle is the 2th map in rotation (Only The Zapto Pit). It's a special map in many ways, featuring a larger, 
       more open playable area, unique fresh layout, map-specific.
@@ -73,14 +79,18 @@
 ***
 **──────────────────────── Skyblock (Inspired by Hypixel) ────────────────────────**
 - # **Skyblock**
-  - Zapto SkyBlock, or simply SkyBlock, is a persistent minigame. It can be accessed by 
-clicking on the NPC in the Main Lobby, by pressing on the head icon in the server selector menu. 
-SkyBlock has no win condition or specific goal; rather, players create their own goals: some attempt 
-to get the best armor and weapons, some work to maximize their skills, and some build impressive islands. 
-Players start on the Private Island, and are given quests that teach them how to play. When players
-go through the portal to the Hub, they have many options. They can start leveling skills, such as 
-Mining, Farming, and Combat. There are separate islands focused on specific skills, unlocked after a certain 
-amount of levels in that skill. Leveling these skills up increases various statistics, AND MORE!
+  - **General Information:**
+    - Skyblock is a game where you spawn on an island, mine some wood, bridge to another island, and enter a portal to a completely new type of dimension 
+      where there is an auction house, bazaar (place to buy basic resources), forest, coal mine, farm, mountain, anything you can name. There are tons of 
+      things to do in skyblock as you have skills and collections to level up to give you access to recipes which can make you stronger and a much more 
+      versatile skyblock player in general.
+  - **Destinations Information:**
+      - **⏣ Private Island:** The Private Island (also known as the Player's Island) is where all players begin their SkyBlock adventure. Players can build and break blocks freely here, allowing them to customize the island to their liking. They can also place Minions to harvest resources. players can also place Portals to quickly travel to some Public Island locations. Many players use their island primarily for function, but some create interesting or useful islands for others to visit. If the player falls into the void on the Private Island, they do not lose any coins unless they are in combat. Death from any other source of damage, including fall damage or suffocation, causes the player to lose coins.
+        - Includes Area: ⏣ Private Island.
+      - **⏣ Hub Island:** The Hub Island is the first location you can warp to from your Private Island. This island serves as a gateway to other islands as you can level up your skills here to access said islands.
+        - Includes Area: ⏣ Coal Mine, ⏣ Farm, ⏣ Wilderness, ⏣ Village, ⏣ Forest.
+      - **⏣ Gold Mine (V1.2.0):** The Gold Mine is an island that players progress to after the Coal Mine. The mine consists of Coal Ore, Iron Ore, Gold Ore and Cobblestone.
+        - Includes Area: ⏣ Gold Mine.
 
 
 
