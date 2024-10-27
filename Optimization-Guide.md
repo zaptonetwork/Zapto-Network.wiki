@@ -1,27 +1,19 @@
 # Guide
 ***
-- **Enable Dynamic Light**: It required for most of our minigames, it used to enchance light in
-Minecraft. Most of our minigames require it, so turn it on.
-- **Disable Lazy Chunk Loading**: That setting may causes a lot of error, it doesn't improve
-the FPS and also causes chunk fail on load.
-- **Use Performance Preference**: This feature is now available in Zapto Version 1.2.0, it helps
-you choose which option would you choose. 
-    - When Enable: Reduce Particles, Limitation Experience.
-    - Auto: Server auto check player responsibility (tick) and auto select.
-    - When Disable: Allowed All Particles, Full Experience.
-- **Disable VPN**: Server has denied any connection using VPN, so don't try to use it.
-- **Enable Sky (Optional)**: Always show darkness sky in Skyblock when entering Graveyard.
-- **Recommended Client Versions**: 1.8.X is the best choice for you, This is the
-best MC Version for minigames now, It has a better performance and more compatible to our server.
-You can use another MC Server, we support any client versions from 1.7.X - 1.21. (Skyblock
-only support 1.7.X - 1.17.1).
-- Incompatible With Forge: You can still use any mod in my server, but it usually doesn't work
-well. By default, our server isn't compatible with any mod in forge.
-- Modification Clients: This is the most useful tool to help improve your experience. But, Some
-of them aren't acceptable, so there are some blacklisted modification clients that listed below:
+
+- **Enable Dynamic Light:** This feature is required for most of our minigames and is used to enhance lighting in Minecraft. Since most of our minigames require it, please turn it on.
+- **Disable Lazy Chunk Loading:** This setting may cause numerous errors; it does not improve FPS and can also lead to chunk loading failures.
+- **Use Performance Preference:** This feature is now available in Zapto Version 1.2.0 and helps you choose your preferred option.
+    - When Enabled: Reduces particles and limits experience.
+    - Auto: The server automatically checks player responsibilities (tick) and selects options.
+    - When Disabled: Allows all particles and provides full experience.
+- **Disable VPN:** The server denies any connection made using a VPN, so please do not attempt to use one.
+- **Enable Sky (Optional):** Always display a dark sky in Skyblock when entering the Graveyard.
+- **Recommended Client Versions:** Version 1.8.X is the best choice for you. It offers the best performance and compatibility with our minigames. You can use other Minecraft server versions, as we support any client from 1.7.X to 1.21. (Skyblock only supports 1.7.X to 1.17.1.)
+- **Incompatible With Forge:** You can still use mods on our server, but they may not work well. By default, our server is not compatible with any mods from Forge.
+- **Modification Clients:** These tools can greatly improve your experience. However, some of them are not acceptable, and there is a list of blacklisted modification clients below:
   - Slack Clients
   - Raven XD Client
   - DoomsDay Client
   - Aoba Client
   - Meteor Client
-
