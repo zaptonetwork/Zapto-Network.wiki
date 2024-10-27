@@ -122,6 +122,9 @@ Collecting from Fishing Minions such as Fishing Minions and Clay Minions
       - **Alchemy**: is one of the Skills available for players to level up as they perform certain actions that give them Alchemy XP.
         - Reward Per Level: | ✎ Intelligence Bonus, Increases duration for brewed Potions |
         - Gain XP Methods: **N/A**
+      - Another skills like Runcrafting, Dungeoneering,... is not available in this zapto skyblock version at this time. Learn more about these skills in Hypixel Wiki.
+
+
 
 
 
